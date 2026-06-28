@@ -1,0 +1,22 @@
+# env / build
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+requirements.txt
+
+# runtime data (local only)
+clones/
+artifacts/
+reports/
+samples/
+safety_results.json
+
+# offensive MFV research — kept local, NOT in the public open-core
+mfv_generator.py
+mfv_keras.py
+
+# internal business doc — not public
+PRODUCT.md

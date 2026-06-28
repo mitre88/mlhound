@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlhound"
+version = "0.1.0"
+description = "AI/ML supply-chain vulnerability hunter: n-day sibling radar + model-file scanner-diff + adversarial triage for the huntr bug-bounty program."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"   # modelscan does not support 3.13 yet
+license = { text = "MIT" }
+authors = [{ name = "Alejandro Hernandez Mitre" }]
+keywords = ["security", "machine-learning", "supply-chain", "pickle", "bug-bounty", "huntr", "sast"]
+dependencies = [
+    "picklescan>=1.0.4",
+    "modelscan>=0.8.8",
+    "fickling>=0.1.12",
+    "modelaudit>=0.2.49",
+]
+
+[project.scripts]
+mlhound-feed = "feed:main"          # n-day AI/ML CVE radar
+mlhound-hunt = "hunt:main"          # sibling sink-grep
+mlhound-engine = "engine_b:main"    # feed -> hunt orchestrator
+mlhound-scan = "scan_diff:main"     # 4-scanner diff on a model file (defensive)
+mlhound-daily = "daily:main"        # daily radar runner (cron)
+
+[project.urls]
+Homepage = "https://github.com/mitre88/mlhound"
+
+[tool.setuptools]
+py-modules = ["scan_diff", "feed", "hunt", "engine_b", "daily"]
