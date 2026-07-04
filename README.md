@@ -82,6 +82,9 @@ engagement delivers:
 
 - [BentoML — pickle-class deserialization surface](case-studies/bentoml-pickle-deserialization.md)
   (8 sinks ranked by wire-reachability; top hit is the CVE-2025-32375 runner class)
+- [MLflow — the same sinks, after remediation](case-studies/mlflow-pickle-gates.md)
+  (shows what "good" looks like: pickle sinks gated by opt-in checks; the risk is
+  version + config drift, not the code — the buyer learns which side they're on)
 
 Need this against your own stack + pinned dependency versions? Fixed-fee audit — open an issue.
 
