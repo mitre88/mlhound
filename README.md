@@ -75,6 +75,16 @@ huntr → Stripe Connect (→ your CLABE) · W-8BEN (kills US 30% withholding) �
 RESICO at SAT (1–2.5% ISR) · Wise/Bitso for FX. Accounts: huntr.com (GitHub
 OAuth) + a public HuggingFace repo (required to host MFV PoCs).
 
+## Case studies
+
+Real audits run with this tooling against public AI/ML projects — the format a paid
+engagement delivers:
+
+- [BentoML — pickle-class deserialization surface](case-studies/bentoml-pickle-deserialization.md)
+  (8 sinks ranked by wire-reachability; top hit is the CVE-2025-32375 runner class)
+
+Need this against your own stack + pinned dependency versions? Fixed-fee audit — open an issue.
+
 ## Guardrails
 
 Authorized security research only. Payloads are benign sentinels (no network,

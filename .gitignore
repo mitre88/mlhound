@@ -20,3 +20,6 @@ mfv_keras.py
 
 # internal business doc — not public
 PRODUCT.md
+
+# sales toolkit (templates + internal pricing) — local only
+sales/
