@@ -85,6 +85,12 @@ engagement delivers:
 - [MLflow — the same sinks, after remediation](case-studies/mlflow-pickle-gates.md)
   (shows what "good" looks like: pickle sinks gated by opt-in checks; the risk is
   version + config drift, not the code — the buyer learns which side they're on)
+- [txtai — archive extraction (tar/zip-slip) done right](case-studies/txtai-archive-extraction.md)
+  (a different sink class; a reference-quality extractor + the checklist to audit
+  your own download-and-unpack helpers against)
+
+Three studies, three honest verdicts — exposed / gated / clean. The product is an
+honest verdict, not a wall of scanner red.
 
 Need this against your own stack + pinned dependency versions? Fixed-fee audit — open an issue.
 
